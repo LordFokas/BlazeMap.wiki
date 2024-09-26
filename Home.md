@@ -16,12 +16,12 @@ Blaze Map is an open-source map mod for Minecraft. Using a layered approach it i
 # The Basics
 This section focuses on the general information that is relevant to every kind of user.
 
-It assumes you have knowledge of The Basic Minecraft Concepts
+It assumes you have knowledge of [The Basic Minecraft Concepts](../The-Basic-Minecraft-Concepts)
 
 ## Layered Approach
 Instead of rendering a single image per map type, Blaze Map keeps multiple layers, each with very specific information.
 
-For example, for the Topography map, these are the 3 layers for one specific Region in one of our test worlds:
+For example, for the Topography map, these are the 3 layers for one specific [Region](../The-Basic-Minecraft-Concepts#region) in one of our test worlds:
 
 ![Base layers](https://github.com/user-attachments/assets/a16714f0-334a-4898-9b66-46d529d658d4)
 _(Note: these layers have transparent backgrounds that have been set to white to make the image more perceptible in dark backgrounds)_
@@ -54,8 +54,8 @@ Core technical information important for both addon developers and contributors
 
 Internally Blaze Map is divided in 3 parts:
 - The engine, which does all the heavy lifting.
-  - Detect chunk changes
-  - Collect data from changed chunks and manage collected data (called Master Data, aka MD)
+  - Detect [Chunk](../The-Basic-Minecraft-Concepts#chunk) changes
+  - Collect data from changed [Chunks](../The-Basic-Minecraft-Concepts#chunk) and manage collected data (called Master Data, aka MD)
   - Produce imagery and send notifications from new or changed MD
 - The features, (almost entirely) decoupled from the engine, that communicate with it mostly via API
   - GUIs (fullscreen map, minimap, waypoint management)
