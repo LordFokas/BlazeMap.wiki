@@ -28,6 +28,9 @@ A blob of data representing one aspect of a chunk. Typically it is composed of o
 ## Collector
 MD Producer. Collects MD from a given chunk. They need to run in the main game thread to ensure the chunk isn't modified in parallel, and so they have _some_ impact on tick times and must be as efficient as possible.
 
+## Layer (Pipeline)
+MD Consumer. Uses one or more MD from a single chunk to generate the respective chunk tile. This small image is later inserted at the right coordinates of the [LRT](#layerregiontile-lrt) to form, literally, the bigger picture (region sized).
+
 ## Transformer
 MD Consumer and Producer. Can transform one ore more types of MD from a single chunk into another MD for the same chunk, however, because they run without direct access to the chunk itself they are executed in the background threads and so performance isn't as critical. Thus, if an MD can be produced with Transformers from existing MD, it should not be produced in a Collector. As of this point it is not guaranteed that a Transformer can run on data produced by another Transformer.
 
