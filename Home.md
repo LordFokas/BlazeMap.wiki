@@ -22,13 +22,14 @@ It assumes you have knowledge of The Basic Minecraft Concepts
 Instead of rendering a single image per map type, Blaze Map keeps multiple layers, each with very specific information.
 
 For example, for the Topography map, these are the 3 layers for one specific Region in one of our test worlds:
+
 ![Base layers](https://github.com/user-attachments/assets/a16714f0-334a-4898-9b66-46d529d658d4)
+_(Note: these layers have transparent backgrounds that have been set to white to make the image more perceptible in dark backgrounds)_
+
 From left to right:
 - Topography layer: encodes the altitude of solid ground (ignores vegetation, trees, and water) into a color.
 - Topography isolines: each line marks a place where the ground raises or lowers a set amount of blocks. Spaced out lines mean the terrain is fairly flat, while many lines packed together indicate a very steep surface.
 - Water depth: darker blue means deeper water.
-
-_(Note: these layers have transparent backgrounds that have been set to white to make the image more perceptible in dark backgrounds)_
 
 These layers are then superimposed on the fly, to generate the actual map the player sees:
 
