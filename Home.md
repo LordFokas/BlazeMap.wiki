@@ -48,7 +48,7 @@ This section focuses on gameplay features
 This section focuses on configuration and extensibility
 
 # Technical Principles
-Core technical information important for both addon developers and contributors
+Core technical information important for both addon developers and contributors. If you are a player or a pack creator your journey probably ends here, but if you do have technical minecraft and/or programming knowledge and are curious to know how Blaze Map works inside, be our guest and continue reading 🙂
 
 ## Structure
 
