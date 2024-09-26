@@ -1,4 +1,4 @@
-# User Facing Terminology
+# User Facing Terms
 ## Map Type
 One of the maps (in the image sense) you can see ingame, such as Aerial or Topography. The term map is ambiguous, as it has multiple meanings both in the game and in programming, making its usage difficult in both contexts, so, Map Type was chosen.
 
