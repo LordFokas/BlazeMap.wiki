@@ -20,7 +20,10 @@ AKA full map or fullscreen map. Renders fullscreen with lots of buttons and thin
 
 # Technical Terms
 ## Engine
+The part of Blaze Map that manages all the technical aspects of map generation. Contains infrastructure to back most of the mod's functionality, as well as keeps one running Pipeline per active dimension.
+
 ## Pipeline
+The part of the Engine that manages all Master Data activities. It runs Collectors, Transformers, Processors, Layers, LRT generation and caching, MD serialization and caching, and sends notifications when an LRT changes.
 
 ## Master Data (MD)
 A blob of data representing one aspect of a chunk. Typically it is composed of one or more 16x16 grids of data points. The entire engine runs on these, and they power every aspect of the map generation
@@ -28,8 +31,13 @@ A blob of data representing one aspect of a chunk. Typically it is composed of o
 ## Collector
 MD Producer. Collects MD from a given chunk. They need to run in the main game thread to ensure the chunk isn't modified in parallel, and so they have _some_ impact on tick times and must be as efficient as possible.
 
-## Layer (Pipeline)
-MD Consumer. Uses one or more MD from a single chunk to generate the respective chunk tile. This small image is later inserted at the right coordinates of the [LRT](#layerregiontile-lrt) to form, literally, the bigger picture (region sized).
+## Layer (Technical)
+MD Consumer. Uses one or more MD from a single chunk to generate the respective chunk tile. This small image is later inserted at the right coordinates of the LRT to form, literally, the bigger picture (region sized).
+
+Comes in 3 flavors:
+- **Physical**: The default Layer type. Generates tiles that are saved on disk. The only kind that interacts with MD and runs on the Pipeline.
+- **Synthetic**: Also displays pixels on the map, but instead of being generated from MD in the pipeline, they are calculated on the fly at render time.
+- **Fake / Ghost**: Does not generate any images or save anything. Only used to attach markers to.
 
 ## Transformer
 MD Consumer and Producer. Can transform one ore more types of MD from a single chunk into another MD for the same chunk, however, because they run without direct access to the chunk itself they are executed in the background threads and so performance isn't as critical. Thus, if an MD can be produced with Transformers from existing MD, it should not be produced in a Collector. As of this point it is not guaranteed that a Transformer can run on data produced by another Transformer.
