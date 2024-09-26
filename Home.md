@@ -1,6 +1,6 @@
 ![BlazeMap_Logo](https://github.com/user-attachments/assets/3768e154-5e04-4ce2-8d2d-3d6aa14de6c4)
 
-Blaze Map is an open-source map mod for Minecraft. Using a layered approach it is possible to provide players with a lot more information, and allow them to switch bits and pieces on and off on the fly to focus on what's important. This system runs on top of an extremely powerful and versatile cartography engine, couple with a comprehensive API that allows other mods to contribute to and manipulate the maps and associated objects.
+Blaze Map is an open-source map mod for Minecraft. Using a layered approach it is possible to provide players with a lot more information, and allow them to switch bits and pieces on and off on the fly to focus on what's important. This system runs on top of an extremely powerful and versatile cartography engine, coupled with a comprehensive API that allows other mods to contribute to and manipulate the maps and associated objects.
 
 ***
 
