@@ -19,7 +19,7 @@ This section focuses on the general information that is relevant to every kind o
 It assumes you have knowledge of [The Basic Minecraft Concepts](The-Basic-Minecraft-Concepts)
 
 ## Layered Approach
-Instead of rendering a single image per map type, Blaze Map keeps multiple layers, each with very specific information.
+Instead of rendering a single image per map type, Blaze Map keeps multiple layers, each with very specific information. This allows us to give users buttons to enable and disable layers on the fly, adding or removing their images and any associated markers instantly.
 
 For example, for the Topography map, these are the 3 layers for one specific [Region](The-Basic-Minecraft-Concepts#region) in one of our test worlds:
 
