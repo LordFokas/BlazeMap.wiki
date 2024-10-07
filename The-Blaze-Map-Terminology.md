@@ -51,4 +51,4 @@ A single map image, that saves to disk as PNG. Blaze Map divides images (tiles) 
 This is an engine class that is responsible for loading, updating, and saving these images.
 
 ## RegionPos
-The same way Minecraft has BlockPos and ChunkPos to represent the coordinates of a block or chunk, we have RegionPos to represent the coordinates of a chunk. This class is part of the Blaze Map API and is used for almost everything.
+The same way Minecraft has BlockPos and ChunkPos to represent the coordinates of a block or chunk, we have RegionPos to represent the coordinates of a region. This class is part of the Blaze Map API and is used for almost everything.
